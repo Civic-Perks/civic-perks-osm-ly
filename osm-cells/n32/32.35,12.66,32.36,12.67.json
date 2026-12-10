@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":32.35,"west":12.66,"north":32.36,"east":12.67},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["way/982185501",32.35228,12.66619,"gg","landuse/residential"],["node/4227858190",32.35722,12.66748,"","amenity/police"]]}

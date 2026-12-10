@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":30.89,"west":17.22,"north":30.9,"east":17.23},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/5230334723",30.89962,17.22807,"مستشفي هراوه القروي","amenity/clinic"],["way/1039868414",30.89969,17.22761,"","amenity/hospital"]]}

@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":32.7,"west":12.6,"north":32.71,"east":12.61},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/5859107607",32.7091,12.6012,"محطة وقود","amenity/fuel"],["way/919734616",32.70958,12.60213,"","amenity/school"]]}

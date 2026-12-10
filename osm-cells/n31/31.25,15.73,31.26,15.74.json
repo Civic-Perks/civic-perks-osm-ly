@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":31.25,"west":15.73,"north":31.26,"east":15.74},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["way/1446090524",31.25055,15.73645,"","amenity/hospital"],["node/8893000044",31.25154,15.73555,"","amenity/place_of_worship"]]}
