@@ -4,8 +4,9 @@ The named places and the cities of **Libya** (LY), cut so
 a map can read one part at a time. Every row is `[id, lat, lon, name, kind]`: the OSM id,
 the point, the name and the tag pair that draws it.
 
-- 61,845 places in 8 part(s) of this repository
+- 61,933 places in 8 part(s) of this repository
 - 1,623 cities, towns, villages and hamlets in 1 file(s) under `cities/`
+- 471 transport stops and 0 route relations under `transport/` (stops `[id, lat, lon, name, kind, mode, routeIds[]]`; routes `[routeId, mode, ref, name, from, to, operator, colour, destinations[], stops[]]`)
 - source: OpenStreetMap, Geofabrik extract
 - licence: ODbL-1.0 — data © OpenStreetMap contributors
 
@@ -15,18 +16,18 @@ country's OpenStreetMap extract by `mirror/country_jobs/` in the Civic Perks rep
 
 ## Cities
 
-The cities and towns this repository names — **50 cities**, **208 towns** and 1,365 smaller settlements, 1,623 rows in all:
+The cities and towns this repository names — **49 cities**, **208 towns** and 1,366 smaller settlements, 1,623 rows in all:
 
 | City | Kind | Latitude | Longitude |
 | --- | --- | ---: | ---: |
-| أوباري Awbari | city | 26.5909 | 12.7696 |
 | الحرابة | city | 31.8768 | 11.5816 |
 | الرحيبات | city | 31.8837 | 11.8986 |
 | الزاوية | city | 32.7597 | 12.7356 |
 | العجيلات Al Ajyaylat | city | 32.7578 | 12.3774 |
-| بني وليد Bani Walid | city | 31.7600 | 14.0173 |
 | صرمان | city | 32.7550 | 12.5744 |
 | ⴰⵊⴷⴰⴱⵉⵢⴰ إجدابيا Ajdabiya | city | 30.7550 | 20.2234 |
+| ⴰⵜ ⵡⵍⵉⴷ بني وليد Bani Walid | city | 31.7600 | 14.0173 |
+| ⴰⵡⴱⴰⵔⵉ أوباري Awbari | city | 26.5909 | 12.7696 |
 | ⴱⵏⵖⴰⵣⵉ بنغازي Benghazi | city | 32.1200 | 20.0812 |
 | ⴷⵔⵏⴰ درنة Derna | city | 32.7594 | 22.6383 |
 | ⴷⵔⵏⴰ درنة Derna | city | 32.7636 | 22.6228 |
@@ -46,7 +47,6 @@ The cities and towns this repository names — **50 cities**, **208 towns** and 
 | ⵍⵅⵎⵙ الخمس Khoms | city | 32.6522 | 14.2680 |
 | ⵍⵎⵔⵊ المرج Marj | city | 32.4853 | 20.8327 |
 | ⵍⵖⵔⵉⴼⴰ الغريفة Ghurayfah | city | 26.5259 | 13.0099 |
-| ⵍⵜⴹⴰⵎⵏ التضامن Tadamon | city | 31.3893 | 12.8516 |
 | ⵍⵣⵀⵔⴰ الزهراء Al-Zahra | city | 32.6780 | 12.8725 |
 | ⵎⵔⵣⵇ مرزق Murzuq | city | 25.9141 | 13.9197 |
 | ⵎⵙⵍⴰⵜⴰ ⵍⵎⵔⴽⵣ مسلاتة المركز Msallata | city | 32.5799 | 14.0417 |
@@ -69,18 +69,13 @@ The cities and towns this repository names — **50 cities**, **208 towns** and 
 | ⵢⴼⵔⵏ يفرن Yefren | city | 32.0633 | 12.5271 |
 | ⵣⵍⵉⵜⵏ زليتن Zliten | city | 32.4676 | 14.5656 |
 | ⵣⵍⵟⵏ زلطن Zulten | city | 32.9462 | 11.8668 |
-| إسبيعة | town | 32.5362 | 13.1765 |
 | الحرابة الجديدة | town | 31.7715 | 11.5626 |
 | الحوامد | town | 31.9755 | 11.1622 |
 | الذهيبة | town | 32.0104 | 10.7000 |
 | الماية | town | 32.7929 | 12.8857 |
-| امساعد | town | 31.6054 | 25.0485 |
-| باب عمروص | town | 32.8965 | 13.2218 |
-| بلدة اشميخ Eshmekh Town | town | 31.4116 | 13.9784 |
 | بنينا | town | 32.0874 | 20.2549 |
 | دريانة | town | 32.3480 | 20.3111 |
 | قصر ابوهادي | town | 31.0662 | 16.6504 |
-| مرادة | town | 29.2235 | 19.2040 |
 | ⴰⴱⵓ ⵇⵔⵉⵏ الهيشة - أبوقرين | town | 31.4497 | 15.2550 |
 | ⴰⴱⵓ ⵖⵉⵍⴰⵏ أبو غيلان | town | 32.2564 | 13.0382 |
 | ⴰⴱⵓ ⵙⵍⵉⵎ أبو سليم Abu Salim | town | 32.8496 | 13.1712 |
@@ -89,6 +84,7 @@ The cities and towns this repository names — **50 cities**, **208 towns** and 
 | ⴰⵇⴰⵔ اقار | town | 26.0934 | 13.5667 |
 | ⴰⵇⴰⵔ اقار | town | 26.0937 | 13.5521 |
 | ⴰⵊⵅⵔⴰ اجخرة | town | 29.2963 | 21.6499 |
+| ⴰⵎⵙⴰⵄⴷ امساعد | town | 31.6054 | 25.0485 |
 | ⴰⵙⴱⵉⵟⴰⵜ اسبيطات | town | 26.0909 | 13.6899 |
 | ⴰⵙⴱⵉⵟⴰⵜ اسبيطات | town | 26.0955 | 13.6931 |
 | ⴰⵙⵍⵏⵟⴰ اسلنطة | town | 32.5903 | 21.7158 |
@@ -100,6 +96,7 @@ The cities and towns this repository names — **50 cities**, **208 towns** and 
 | ⴱⴰⴱ ⴱⵏ ⵖⵛⵉⵔ باب بن غشير | town | 32.8723 | 13.1956 |
 | ⴱⴰⴱ ⵄⴽⴰⵔⴰ باب عكارة Bab Akara | town | 32.8733 | 13.1789 |
 | ⴱⴰⴱ ⵄⵉⵏ ⵣⴰⵔⴰ باب عين زارة | town | 32.8727 | 13.2154 |
+| ⴱⴰⴱ ⵄⵎⵔⵓⵚ باب عمروص | town | 32.8965 | 13.2218 |
 | ⴱⴰⴱ ⵇⵔⵇⴰⵔⵛ باب قرقارش | town | 32.8804 | 13.1539 |
 | ⴱⴰⴱ ⵇⵔⵊⵉ باب قرجي Bab Gorji | town | 32.8762 | 13.1562 |
 | ⴱⴰⴱ ⵍⴼⵔⵏⴰⵊ باب الفرناج | town | 32.8770 | 13.2163 |
@@ -135,6 +132,8 @@ The cities and towns this repository names — **50 cities**, **208 towns** and 
 | ⵇⵡⵇⴰⵙ Gogaas قـــوقــاس | town | 32.4255 | 14.2236 |
 | ⵉⴷⵔⵉ إدري | town | 27.4457 | 13.0491 |
 | ⵉⵏⴷ ⵢⵃⵢⴰ أولاد يحيى | town | 32.0187 | 12.5220 |
+| ⵉⵙⴱⵉⵄⴰ إسبيعة | town | 32.5362 | 13.1765 |
+| ⵉⵛⵎⵉⵅ بلدة اشميخ Eshmekh Town | town | 31.4116 | 13.9784 |
 | ⵊⵄⴼⵔ جعفر | town | 32.1429 | 13.0556 |
 | ⵊⵏⵣⵓⵔ جنزور | town | 32.8254 | 13.0262 |
 | ⵊⵔⴷⵙ ⵍⵄⴱⵉⴷ جردس العبيد | town | 32.3027 | 20.9868 |
@@ -209,6 +208,7 @@ The cities and towns this repository names — **50 cities**, **208 towns** and 
 | ⵍⵣⵉⵖⵏ الزيغن | town | 27.3675 | 14.9103 |
 | ⵍⵣⵉⵖⵏ الزيغن | town | 27.3695 | 14.9128 |
 | ⵍⵣⵡⵢⴰ الزوية | town | 27.5738 | 14.2268 |
+| ⵎⵔⴰⴷⴰ مرادة | town | 29.2235 | 19.2040 |
 | ⵎⵔⴰⵡⴰ مراوة | town | 32.4834 | 21.4097 |
 | ⵎⵔⵙⴰ ⵍⴱⵔⵉⵇⴰ مرسى البريقة | town | 30.4073 | 19.5788 |
 | ⵎⵔⵜⵓⴱⴰ مرتوبة | town | 32.5752 | 22.7619 |

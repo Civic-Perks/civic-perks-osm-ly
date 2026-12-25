@@ -1,0 +1,30 @@
+{
+ "schema": "civic-perks.osm-transport/country/1",
+ "country": {
+  "iso": "LY",
+  "name": "Libya"
+ },
+ "at": "2026-12-25T14:30:05Z",
+ "source": "OpenStreetMap, Geofabrik extract",
+ "license": "ODbL-1.0",
+ "attribution": "\u00a9 OpenStreetMap contributors",
+ "count": 471,
+ "parts": [
+  {
+   "file": "transport/stops/part-0001.json",
+   "count": 471,
+   "bytes": 45909,
+   "south": 20.9939,
+   "north": 36.81
+  }
+ ],
+ "bytes": 45909,
+ "maxBytesPerPart": 900000,
+ "row": "[id, lat, lon, name, kind, mode, routeIds[]]",
+ "routes": {
+  "count": 0,
+  "parts": [],
+  "bytes": 0,
+  "row": "[routeId, mode, ref, name, from, to, operator, colour, destinations[], stops[]]"
+ }
+}

@@ -4,70 +4,70 @@
   "iso": "LY",
   "name": "Libya"
  },
- "at": "2026-12-09T19:54:18Z",
+ "at": "2026-12-25T14:30:05Z",
  "source": "OpenStreetMap, Geofabrik extract",
  "license": "ODbL-1.0",
  "attribution": "\u00a9 OpenStreetMap contributors",
- "count": 61845,
+ "count": 61933,
  "parts": [
   {
    "file": "places/part-0001.json",
-   "count": 9945,
-   "bytes": 899775,
+   "count": 9937,
+   "bytes": 899807,
    "south": 20.5478,
-   "north": 29.278
+   "north": 29.2413
   },
   {
    "file": "places/part-0002.json",
-   "count": 8630,
-   "bytes": 899789,
-   "south": 29.2779,
-   "north": 31.7453
+   "count": 8632,
+   "bytes": 899781,
+   "south": 29.2412,
+   "north": 31.7449
   },
   {
    "file": "places/part-0003.json",
-   "count": 7972,
-   "bytes": 899800,
-   "south": 31.7453,
-   "north": 32.1193
+   "count": 7954,
+   "bytes": 899788,
+   "south": 31.7448,
+   "north": 32.1174
   },
   {
    "file": "places/part-0004.json",
-   "count": 8237,
-   "bytes": 899979,
-   "south": 32.1193,
-   "north": 32.438
+   "count": 8235,
+   "bytes": 899767,
+   "south": 32.1173,
+   "north": 32.4356
   },
   {
    "file": "places/part-0005.json",
-   "count": 8834,
-   "bytes": 899816,
-   "south": 32.438,
-   "north": 32.7428
+   "count": 8849,
+   "bytes": 899752,
+   "south": 32.4355,
+   "north": 32.7408
   },
   {
    "file": "places/part-0006.json",
-   "count": 7508,
-   "bytes": 899719,
-   "south": 32.7427,
-   "north": 32.8297
+   "count": 7506,
+   "bytes": 899856,
+   "south": 32.7408,
+   "north": 32.8287
   },
   {
    "file": "places/part-0007.json",
-   "count": 7668,
-   "bytes": 899820,
-   "south": 32.8297,
-   "north": 32.8862
+   "count": 7664,
+   "bytes": 899783,
+   "south": 32.8286,
+   "north": 32.8856
   },
   {
    "file": "places/part-0008.json",
-   "count": 3051,
-   "bytes": 331342,
-   "south": 32.8861,
+   "count": 3156,
+   "bytes": 344037,
+   "south": 32.8855,
    "north": 36.81
   }
  ],
- "bytes": 6630040,
+ "bytes": 6642571,
  "maxBytesPerPart": 900000,
  "row": "[id, lat, lon, name, kind]",
  "cities": {
@@ -78,15 +78,24 @@
    {
     "file": "cities/part-0001.json",
     "count": 1623,
-    "bytes": 239597,
+    "bytes": 240651,
     "south": 20.922,
     "north": 33.1496
    }
   ],
-  "bytes": 239597
+  "bytes": 240651
+ },
+ "transport": {
+  "schema": "civic-perks.osm-transport/country/1",
+  "at": "2026-12-25T14:30:05Z",
+  "count": 471,
+  "routes": 0,
+  "parts": 1,
+  "routeParts": 0,
+  "index": "transport/index.json"
  },
  "repository": "civic-perks-osm-ly",
  "repositoryOf": 1,
  "repositoryIndex": 1,
- "cells": 13046
+ "cells": 13066
 }
